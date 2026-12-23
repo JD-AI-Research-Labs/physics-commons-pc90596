@@ -1,0 +1,3 @@
+Hermite direction identities through input degree 9: 42
+Gaussian cost expansions for three quadratic forms: 343 triples
+Free time-profile identity passed on an exact polynomial grid.
